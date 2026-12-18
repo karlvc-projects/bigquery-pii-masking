@@ -1,0 +1,4 @@
+project_id  = "my-demo-project"
+location    = "us"
+pii_readers = ["group:fraud-ops@example.com"]
+analysts    = ["group:analytics@example.com"]

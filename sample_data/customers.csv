@@ -1,0 +1,41 @@
+customer_id,full_name,email,phone,date_of_birth,government_id,account_number,state,support_notes,created_at
+C00000,Farid Santos,farid.santos0@example.com,555-504-1791,1979-01-16,919-78-2542,913909960308,NY,"No issues, general question about fees.",2026-12-01T02:01:00+00:00
+C00001,Elena Okafor,elena.okafor1@example.com,555-247-9858,1969-03-28,925-83-6054,865797543231,IL,"No issues, general question about fees.",2026-12-01T16:56:00+00:00
+C00002,Elena Reyes,elena.reyes2@example.com,555-606-6627,1975-04-04,967-46-2199,597971147104,FL,Verified identity with SSN 967-46-2199 on the call.,2026-12-01T23:43:00+00:00
+C00003,Jon Lund,jon.lund3@example.com,555-391-7320,1999-02-02,995-54-1369,127684268465,FL,Disputed charge on card 4000752917034236.,2026-12-01T16:56:00+00:00
+C00004,Grace Kim,grace.kim4@example.com,555-254-2359,1985-05-27,932-29-4800,289078666617,FL,"No issues, general question about fees.",2026-12-01T10:52:00+00:00
+C00005,Grace Rao,grace.rao5@example.com,555-295-2103,1963-02-26,936-66-3659,962459571177,WA,Customer asked to update email to grace.rao5@example.com.,2026-12-01T07:05:00+00:00
+C00006,Hiro Novak,hiro.novak6@example.com,555-187-3361,1991-03-25,923-53-5337,852538885393,NY,Customer asked to update email to hiro.novak6@example.com.,2026-12-01T08:54:00+00:00
+C00007,Grace Kim,grace.kim7@example.com,555-304-9480,1970-03-05,973-55-1474,353799075116,FL,Customer asked to update email to grace.kim7@example.com.,2026-12-01T16:02:00+00:00
+C00008,Dev Lund,dev.lund8@example.com,555-282-8109,1997-01-27,991-52-2421,752882001826,NY,"No issues, general question about fees.",2026-12-01T20:20:00+00:00
+C00009,Dev Rao,dev.rao9@example.com,555-357-4486,1965-11-12,947-74-4940,288072902227,IL,"No issues, general question about fees.",2026-12-01T18:09:00+00:00
+C00010,Ben Reyes,ben.reyes10@example.com,555-163-6340,1961-04-01,997-76-9695,759898347887,IL,"No issues, general question about fees.",2026-12-01T02:09:00+00:00
+C00011,Dev Reyes,dev.reyes11@example.com,555-997-5253,2000-03-27,981-35-8332,524273167232,FL,Customer asked to update email to dev.reyes11@example.com.,2026-12-01T05:16:00+00:00
+C00012,Grace Reyes,grace.reyes12@example.com,555-513-6556,1973-04-02,963-35-6842,113114402426,FL,"No issues, general question about fees.",2026-12-01T17:29:00+00:00
+C00013,Elena Okafor,elena.okafor13@example.com,555-252-9791,1998-05-29,975-83-9103,141705864920,IL,"No issues, general question about fees.",2026-12-01T07:35:00+00:00
+C00014,Dev Miller,dev.miller14@example.com,555-265-5290,1960-09-08,916-33-4305,883873716786,IL,Customer asked to update email to dev.miller14@example.com.,2026-12-01T00:37:00+00:00
+C00015,Elena Kim,elena.kim15@example.com,555-335-6614,1990-01-29,935-91-3289,934072247045,TX,"No issues, general question about fees.",2026-12-01T09:37:00+00:00
+C00016,Isla Haddad,isla.haddad16@example.com,555-350-1564,1971-11-07,949-37-6842,269060443198,NY,Customer asked to update email to isla.haddad16@example.com.,2026-12-01T03:03:00+00:00
+C00017,Jon Okafor,jon.okafor17@example.com,555-882-6343,1963-10-26,973-29-5655,025167800837,TX,Called from 555-882-6343 about a declined card.,2026-12-01T01:03:00+00:00
+C00018,Asha Lund,asha.lund18@example.com,555-916-2148,1981-06-27,974-78-2506,409319254499,NY,Customer asked to update email to asha.lund18@example.com.,2026-12-01T23:20:00+00:00
+C00019,Asha Lund,asha.lund19@example.com,555-162-8959,1981-03-19,944-96-2630,471874633191,NY,Customer asked to update email to asha.lund19@example.com.,2026-12-01T00:35:00+00:00
+C00020,Isla Novak,isla.novak20@example.com,555-468-3172,1973-07-18,987-90-9335,656515055613,FL,Disputed charge on card 4000415377602077.,2026-12-01T04:48:00+00:00
+C00021,Asha Novak,asha.novak21@example.com,555-359-7098,1979-07-27,918-60-7392,535606883106,WA,Verified identity with SSN 918-60-7392 on the call.,2026-12-01T17:26:00+00:00
+C00022,Jon Santos,jon.santos22@example.com,555-759-5689,1990-01-01,972-16-3085,122138783757,WA,"No issues, general question about fees.",2026-12-01T13:27:00+00:00
+C00023,Carla Reyes,carla.reyes23@example.com,555-297-4999,1969-06-02,921-32-6602,450749528831,TX,"No issues, general question about fees.",2026-12-01T12:51:00+00:00
+C00024,Dev Okafor,dev.okafor24@example.com,555-509-8304,1995-02-16,965-49-1357,322817180023,IL,Called from 555-509-8304 about a declined card.,2026-12-01T03:43:00+00:00
+C00025,Asha Novak,asha.novak25@example.com,555-231-5125,1984-02-10,977-91-8166,745378383064,CA,Customer asked to update email to asha.novak25@example.com.,2026-12-01T10:17:00+00:00
+C00026,Asha Kim,asha.kim26@example.com,555-610-7881,1963-01-09,920-42-4732,734337344197,IL,"No issues, general question about fees.",2026-12-01T07:00:00+00:00
+C00027,Carla Kim,carla.kim27@example.com,555-596-7832,1992-11-12,995-17-3398,125328704655,WA,Verified identity with SSN 995-17-3398 on the call.,2026-12-01T03:51:00+00:00
+C00028,Carla Miller,carla.miller28@example.com,555-102-2281,1984-04-16,945-20-6758,355706360607,CA,Verified identity with SSN 945-20-6758 on the call.,2026-12-01T15:14:00+00:00
+C00029,Asha Novak,asha.novak29@example.com,555-299-2029,1964-10-23,987-53-6946,764672720429,NY,Called from 555-299-2029 about a declined card.,2026-12-01T16:13:00+00:00
+C00030,Farid Haddad,farid.haddad30@example.com,555-571-6928,1999-08-18,986-20-9386,149131677232,WA,Disputed charge on card 4000362361078852.,2026-12-01T03:35:00+00:00
+C00031,Hiro Park,hiro.park31@example.com,555-790-4849,1970-07-25,978-95-2985,493516438831,FL,Called from 555-790-4849 about a declined card.,2026-12-01T05:14:00+00:00
+C00032,Hiro Rao,hiro.rao32@example.com,555-204-1073,1998-11-07,970-39-8344,794019953055,NY,"No issues, general question about fees.",2026-12-01T06:04:00+00:00
+C00033,Asha Kim,asha.kim33@example.com,555-361-1626,1962-11-02,986-93-4333,168281264644,WA,Disputed charge on card 4000056529413078.,2026-12-01T13:55:00+00:00
+C00034,Asha Novak,asha.novak34@example.com,555-863-6852,1999-08-08,963-63-1298,722008261995,FL,"No issues, general question about fees.",2026-12-01T12:26:00+00:00
+C00035,Isla Santos,isla.santos35@example.com,555-249-6700,1988-07-18,946-30-9538,192396937293,CA,"No issues, general question about fees.",2026-12-01T13:14:00+00:00
+C00036,Grace Reyes,grace.reyes36@example.com,555-260-7284,1973-10-28,955-25-3448,366578720097,WA,Disputed charge on card 4000330805169784.,2026-12-01T19:53:00+00:00
+C00037,Dev Lund,dev.lund37@example.com,555-881-8508,1963-09-09,932-70-7559,810862019132,WA,Called from 555-881-8508 about a declined card.,2026-12-01T10:42:00+00:00
+C00038,Elena Santos,elena.santos38@example.com,555-802-4622,1982-09-12,918-54-5132,550326245624,CA,"No issues, general question about fees.",2026-12-01T08:06:00+00:00
+C00039,Isla Rao,isla.rao39@example.com,555-751-6894,1994-04-19,967-81-9543,732904844950,FL,Verified identity with SSN 967-81-9543 on the call.,2026-12-01T02:46:00+00:00
